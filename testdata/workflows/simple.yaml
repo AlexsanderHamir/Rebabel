@@ -1,0 +1,5 @@
+steps:
+  - id: step1
+    block: test.block@1.0.0
+    with:
+      message: "Hello, World!"

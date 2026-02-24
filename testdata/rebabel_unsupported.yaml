@@ -1,0 +1,13 @@
+id: acme.data
+version: 0.1.0
+
+blocks:
+  - name: transform
+    entrypoint: ./bin/transform
+    input_schema:
+      type: object
+      oneOf:
+        - type: object
+      properties:
+        values:
+          type: array
